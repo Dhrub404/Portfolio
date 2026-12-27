@@ -85,5 +85,5 @@ Simply open `src/config/userConfig.ts` and modify the JSON object. The global `P
 <hr/>
 
 <div align="center">
-  <sub>Built with passion, code, and a lot of caffeine by <b>Alok Singh</b></sub>
+  <sub>Built with passion, code, and a lot of caffeine by <b>Dhrub Mahajan</b></sub>
 </div>

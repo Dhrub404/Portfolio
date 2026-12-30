@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import dynamic from "next/dynamic";
 import { motion } from "framer-motion";
 import { usePortfolioConfig } from "@/context/PortfolioConfigContext";
-import { Volume2, VolumeX, Terminal, FileText, ArrowDown } from "lucide-react";
+import { Volume2, VolumeX, Terminal, Eye, Download, ArrowDown } from "lucide-react";
 import { Github, Linkedin } from "@/components/ui/Icons";
 import { playClickSound, toggleSound, getSoundStatus, playXpSound } from "@/utils/soundManager";
 
@@ -176,13 +176,21 @@ export default function Hero() {
             </button>
             <a
               href={config.profile.resumeUrl}
-              download="Dhrub_Mahajan_Resume.pdf"
               target="_blank"
               rel="noreferrer"
               onClick={handleActionClick}
               className="inline-flex items-center space-x-2 px-6 py-3 border border-emerald/40 hover:border-emerald hover:bg-emerald/10 font-mono text-sm font-semibold tracking-wider text-emerald transition-colors rounded-lg"
             >
-              <FileText className="w-4 h-4" />
+              <Eye className="w-4 h-4" />
+              <span>PREVIEW RESUME</span>
+            </a>
+            <a
+              href={config.profile.resumeUrl}
+              download="Dhrub_Mahajan_Resume.pdf"
+              onClick={handleActionClick}
+              className="inline-flex items-center space-x-2 px-6 py-3 border border-emerald/40 hover:border-emerald hover:bg-emerald/10 font-mono text-sm font-semibold tracking-wider text-emerald transition-colors rounded-lg"
+            >
+              <Download className="w-4 h-4" />
               <span>DOWNLOAD RESUME</span>
             </a>
           </div>
